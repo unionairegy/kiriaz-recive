@@ -14,7 +14,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>مركز صيانة كريازى القاهرة والجيزة | 01030149010</title>
-  <meta name="description" content="مركز صيانة كريازى خدمة منزلية لفحص وتشخيص وإصلاح غسالات وثلاجات وديب فريزر وبوتاجازات وسخانات وتكييفات كريازي في القاهرة والجيزة. اتصل: 01030149010.">
+  <meta name="description" content="مركز صيانة كريازى خدمة منزلية لفحص وتشخيص وإصلاح غسالات وثلاجات وديب فريزر وبوتاجازات وسخانات وتكييفات كريازي في القاهرة والجيزة. اتصل: 01030149010 أو واتساب: 01156174546.">
   <meta name="keywords" content="مركز صيانة كريازى, صيانة غسالات كريازى, صيانة ثلاجات كريازى, صيانة ديب فريزر كريازى, صيانة كريازي القاهرة, صيانة كريازي الجيزة, رقم صيانة كريازي">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 
@@ -149,6 +149,13 @@
           "telephone": "+201030149010",
           "contactType": "حجز الصيانة",
           "availableLanguage": "Arabic"
+        },
+        {
+          "@type": "ContactPoint",
+          "telephone": "+201156174546",
+          "url": "https://wa.me/201156174546",
+          "contactType": "خدمة العملاء عبر واتساب",
+          "availableLanguage": "Arabic"
         }
       ]
     },
@@ -191,7 +198,7 @@
           "name": "1. كيف يمكنني حجز موعد صيانة كريازى؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "يمكنك الاتصال مباشرة على 01030149010 أو إرسال بيانات البلاغ عبر نموذج الحجز في الصفحة، مع توضيح نوع الجهاز والموديل إن أمكن ووصف العطل والمنطقة لتنسيق موعد الزيارة المنزلية."
+            "text": "يمكنك الاتصال مباشرة على 01030149010 أو مراسلتنا عبر واتساب على 01156174546 أو إرسال بيانات البلاغ عبر نموذج الحجز في الصفحة، مع توضيح نوع الجهاز والموديل إن أمكن ووصف العطل والمنطقة لتنسيق موعد الزيارة المنزلية."
           }
         },
         {
@@ -239,7 +246,7 @@
           "name": "7. ما البيانات التي يفضل تجهيزها عند تسجيل البلاغ؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "يفضل تجهيز الاسم، رقم الهاتف، العنوان التفصيلي للزيارة المنزلية، نوع الجهاز والموديل إن وجد، ووصف واضح لمظهر العطل أو رمز الخطأ الظاهر."
+            "text": "يفضل تجهيز الاسم، رقم الهاتف، العنوان التفصيلي للزيارة المنزلية، نوع الجهاز والموديل إن وجد، ووصف واضح لمظهر العطل أو كود العطل الظاهر."
           }
         },
         {
@@ -263,7 +270,7 @@
           "name": "10. ما نطاق التمركز والعنوان المسجل للخدمة المنزلية؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "البيانات المسجلة هي 11 El-Saleh Ayoub St, Al Gabalayah, Zamalek, Cairo Governorate 4270123، وتُقدم خدماتنا كخدمة صيانة منزلية في القاهرة والجيزة، ويمكن التواصل على 01030149010."
+            "text": "البيانات المسجلة هي 11 El-Saleh Ayoub St, Al Gabalayah, Zamalek, Cairo Governorate 4270123، وتُقدم خدماتنا كخدمة صيانة منزلية في القاهرة والجيزة، ويمكن التواصل على 01030149010 أو واتساب 01156174546."
           }
         }
       ]
@@ -309,6 +316,8 @@
       --blue-dark: #0369a1;
       --green: #059669;
       --green-dark: #047857;
+      --primary: #10b981;
+      --primary-dark: #059669;
       --text-main: #1e293b;
       --text-sub: #475569;
       --text-muted: #64748b;
@@ -404,6 +413,18 @@
     }
     .btn-call:hover { background: var(--green-dark); }
 
+    .btn-wa {
+      padding: 0.6rem 1.25rem;
+      border-radius: 8px;
+      background: #166534;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.92rem;
+      display: inline-block;
+      transition: 0.2s;
+    }
+    .btn-wa:hover { background: #14532d; }
+
     .hero {
       background: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 55%, #f8fafc 100%);
       border-bottom: 1px solid var(--border);
@@ -452,8 +473,8 @@
       background: var(--green);
       color: #ffffff;
       font-weight: 900;
-      font-size: 1.1rem;
-      padding: 0.88rem 1.9rem;
+      font-size: 1.08rem;
+      padding: 0.88rem 1.8rem;
       border-radius: 10px;
       display: inline-flex;
       align-items: center;
@@ -461,6 +482,19 @@
       box-shadow: 0 6px 18px rgba(5, 150, 105, 0.22);
     }
     .hero-call-big:hover { background: var(--green-dark); }
+
+    .hero-wa-big {
+      background: #166534;
+      color: #ffffff;
+      font-weight: 900;
+      font-size: 1.08rem;
+      padding: 0.88rem 1.8rem;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .hero-wa-big:hover { background: #14532d; }
 
     .hero-form-btn {
       background: #ffffff;
@@ -657,51 +691,112 @@
     .workflow-step h4 { color: var(--navy); font-size: 1.04rem; margin-bottom: 0.3rem; }
     .workflow-step p { color: var(--text-sub); font-size: 0.9rem; }
 
-    .booking-panel {
-      background: var(--bg-surface);
-      border: 1px solid #93c5fd;
-      border-radius: 18px;
-      padding: clamp(1.5rem, 3.5vw, 2.5rem);
-      margin-bottom: 3.2rem;
-      box-shadow: 0 6px 20px rgba(2, 132, 199, 0.06);
+    /* Old Booking Form Style */
+    .form-wrapper {
+      background: linear-gradient(145deg, #0f172a 0%, #1e293b 100%);
+      border-radius: 20px;
+      border: 2px solid #38bdf8;
+      box-shadow: 0 20px 40px -10px rgba(15, 23, 42, 0.4), 0 0 25px rgba(56, 189, 248, 0.15);
+      padding: 3rem 2.5rem;
+      margin: 3.5rem 0;
+      position: relative;
+      color: #ffffff;
+    }
+    .form-wrapper .section-title {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .form-wrapper .section-title h2 {
+      font-size: 1.8rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+      color: #ffffff;
+    }
+    .form-wrapper .section-title p {
+      color: #94a3b8;
+      font-size: 1rem;
+    }
+    .form-header-badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.15);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 0.35rem 1.2rem;
+      border-radius: 50px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 0.8rem;
     }
     .booking-form {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 1.15rem;
-      margin-top: 1.3rem;
+      gap: 1.4rem;
+      margin-top: 1.5rem;
     }
-    @media (max-width: 768px) { .booking-form { grid-template-columns: 1fr; } }
-    .field { display: flex; flex-direction: column; gap: 0.35rem; }
-    .field.span-2 { grid-column: 1 / -1; }
-    .field label { font-size: 0.92rem; font-weight: 700; color: var(--navy); }
-    .field input, .field select, .field textarea {
-      padding: 0.85rem 1rem;
-      border-radius: 10px;
-      border: 1px solid #cbd5e1;
-      background: #f8fafc;
-      color: var(--navy);
-      font-size: 0.96rem;
-      outline: none;
+    @media (max-width: 768px) {
+      .booking-form {
+        grid-template-columns: 1fr;
+      }
+      .form-wrapper {
+        padding: 2rem 1.2rem;
+      }
     }
-    .field input:focus, .field select:focus, .field textarea:focus {
-      border-color: var(--blue);
-      background: #ffffff;
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
     }
-    .submit-request {
+    .form-group.full-width {
       grid-column: 1 / -1;
-      padding: 1rem 1.8rem;
-      border-radius: 10px;
-      border: none;
-      background: var(--green);
-      color: #ffffff;
-      font-size: 1.08rem;
-      font-weight: 900;
-      cursor: pointer;
-      margin-top: 0.35rem;
     }
-    .submit-request:hover { background: var(--green-dark); }
-    .form-note { text-align: center; color: var(--text-muted); font-size: 0.86rem; margin-top: 0.95rem; }
+    .form-group label {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #f1f5f9;
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      padding: 0.95rem 1.1rem;
+      border: 1.5px solid #334155;
+      border-radius: 10px;
+      font-size: 1rem;
+      outline: none;
+      transition: all 0.25s ease;
+      background: #ffffff;
+      color: #0f172a;
+      font-weight: 500;
+    }
+    .form-group input::placeholder, .form-group textarea::placeholder {
+      color: #94a3b8;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      border-color: #38bdf8;
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.25);
+    }
+    .submit-btn {
+      grid-column: 1 / -1;
+      background: #047857;
+      color: #ffffff;
+      border: none;
+      padding: 1.2rem 2rem;
+      border-radius: 10px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      box-shadow: 0 6px 20px rgba(16, 185, 129, 0.4);
+      margin-top: 0.5rem;
+    }
+    .submit-btn:hover {
+      background: linear-gradient(135deg, #059669 0%, #047857 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(16, 185, 129, 0.55);
+    }
+    .form-footer-note {
+      text-align: center;
+      font-size: 0.88rem;
+      color: #94a3b8;
+      margin-top: 1.2rem;
+    }
 
     .location-split {
       display: grid;
@@ -865,7 +960,7 @@
       color: #94a3b8;
     }
 
-    #booking-section, #privacy-policy { scroll-margin-top: 110px; }
+    #booking-section, #privacy-policy { scroll-margin-top: 150px; }
     @media (max-width: 600px) {
       header { padding: 0.9rem 1rem; justify-content: center; text-align: center; }
       .header-actions { justify-content: center; }
@@ -876,7 +971,7 @@
   <a href="#main-content" class="skip-link">الانتقال إلى المحتوى الرئيسي</a>
 
   <div class="top-strip">
-    خدمة صيانة منزلية واستقبال بلاغات <strong>7 أيام أسبوعيًا (8:00 ص – 1:00 ص)</strong> | القاهرة والجيزة | هاتف: <a href="tel:+201030149010">01030149010</a>
+    خدمة صيانة منزلية واستقبال بلاغات <strong>7 أيام أسبوعيًا (8:00 ص – 1:00 ص)</strong> | القاهرة والجيزة | هاتف: <a href="tel:+201030149010">01030149010</a> | واتساب: <a href="https://wa.me/201156174546" target="_blank" rel="noopener">01156174546</a>
   </div>
 
   <header>
@@ -889,6 +984,7 @@
       <a href="#codes-table-section" class="btn-outline">أكواد الأعطال</a>
       <a href="#booking-section" class="btn-outline">تسجيل بلاغ</a>
       <a href="tel:+201030149010" class="btn-call">اتصل: 01030149010</a>
+      <a href="https://wa.me/201156174546" target="_blank" rel="noopener" class="btn-wa">واتساب</a>
     </div>
   </header>
 
@@ -899,6 +995,7 @@
       <p class="hero-lead">نستقبل طلبات الصيانة المنزلية ونوفر الفحص والتشخيص الدقيق وتحديد سبب العطل الفعلي قبل تنفيذ أي إصلاح في أجهزة كريازي من غسالات وثلاجات وديب فريزر وبوتاجازات وسخانات وتكييفات داخل القاهرة والجيزة. نصل إلى العميل في منزله لمعاينة الجهاز وفحص المكونات الكهربائية والميكانيكية وحرارية التشغيل، مع توضيح خطوات الإصلاح المطلوبة واختبار أداء الجهاز بعد الانتهاء لضمان استقرار التشغيل اليومي.</p>
       <div class="hero-cta-row">
         <a href="tel:+201030149010" class="hero-call-big">اتصال مباشر: 01030149010</a>
+        <a href="https://wa.me/201156174546" target="_blank" rel="noopener" class="hero-wa-big">واتساب: 01156174546</a>
         <a href="#booking-section" class="hero-form-btn">حجز موعد فحص منزلي</a>
       </div>
       <div class="highlights-strip">
@@ -932,7 +1029,7 @@
       <p>تشمل صيانة غسالات كريازى فحص الأعطال التي تواجه الغسالات الأوتوماتيك والفوق أوتوماتيك، مثل عدم سحب المياه، أو عدم تصريف المياه، أو ضعف العصر، أو توقف دوران الحلة، أو اهتزاز الجهاز وارتفاع صوته، أو توقف البرنامج قبل اكتماله، أو ظهور رموز الخطأ على الشاشة. يتم فحص طلمبة الصرف، صمام دخول المياه، قفل الباب، المساعدين، المحرك، الحساسات، ولوحة التحكم والتوصيلات لتحديد سبب العطل الفعلي وتنفيذ الإصلاح المناسب داخل المنزل.</p>
 
       <h3>تنظيم البلاغات والزيارات عبر الخدمة المنزلية</h3>
-      <p>تعمل خدماتنا كخدمة صيانة منزلية دون الحاجة لتوجه العميل إلى مقر أو نقل الجهاز في الحالات التي يمكن فحصها ومعالجتها في مكانها. عند الاتصال على 01030149010 أو إرسال نموذج البلاغ، يساعد ذكر نوع الجهاز والموديل إن أمكن ووصف العطل والمنطقة في القاهرة أو الجيزة على تجهيز الزيارة المنزلية وتنسيق الموعد وفق نطاق التغطية المتاح، مع اختبار الجهاز بعد الانتهاء للتأكد من استقرار تشغيله.</p>
+      <p>تعمل خدماتنا كخدمة صيانة منزلية دون الحاجة لتوجه العميل إلى مقر أو نقل الجهاز في الحالات التي يمكن فحصها ومعالجتها في مكانها. عند الاتصال على 01030149010 أو المراسلة عبر واتساب على 01156174546 أو إرسال نموذج البلاغ، يساعد ذكر نوع الجهاز والموديل إن أمكن ووصف العطل والمنطقة في القاهرة أو الجيزة على تجهيز الزيارة المنزلية وتنسيق الموعد وفق نطاق التغطية المتاح، مع اختبار الجهاز بعد الانتهاء للتأكد من استقرار تشغيله.</p>
     </article>
 
     <div class="section-head">
@@ -1110,7 +1207,7 @@
         <div class="workflow-step">
           <div class="step-badge">1</div>
           <h4>تسجيل بيانات البلاغ</h4>
-          <p>الاتصال على 01030149010 أو إرسال النموذج مع ذكر الجهاز والموديل إن أمكن ووصف العطل.</p>
+          <p>الاتصال على 01030149010 أو واتساب 01156174546 أو إرسال النموذج مع ذكر الجهاز والموديل إن أمكن ووصف العطل.</p>
         </div>
         <div class="workflow-step">
           <div class="step-badge">2</div>
@@ -1130,63 +1227,64 @@
       </div>
     </section>
 
-    <section class="booking-panel" id="booking-section">
-      <div class="section-head" style="margin-bottom: 1rem;">
-        <span class="eyebrow-pill">نموذج طلب الصيانة المنزلية</span>
-        <h2>تسجيل بلاغ صيانة كريازى</h2>
-        <p>أرسل بياناتك لطلب التواصل وتنسيق موعد الزيارة المنزلية حسب توافر الفنيين. إرسال النموذج لا يؤكد الحجز تلقائيًا.</p>
+    <!-- Booking Form Section (Original Style) -->
+    <section class="form-wrapper" id="booking-section">
+      <div class="section-title">
+        <span class="form-header-badge">⚡ استجابة سريعة للقاهرة والجيزة</span>
+        <h2>تسجيل بلاغ صيانة منزلية</h2>
+        <p>أرسل بياناتك لطلب التواصل وتأكيد الموعد حسب توافر الفنيين. إرسال النموذج لا يؤكد الحجز تلقائيًا.</p>
       </div>
 
       <form action="https://formsubmit.co/ed3mnyit@gmail.com" method="POST" class="booking-form">
+        <!-- FormSubmit Configurations -->
         <input type="hidden" name="_subject" value="بلاغ صيانة كريازى جديد - القاهرة والجيزة - 01030149010">
         <input type="hidden" name="_template" value="table">
         <input type="hidden" name="_captcha" value="false">
 
-        <div class="field">
-          <label for="client_name">الاسم بالكامل *</label>
-          <input type="text" autocomplete="name" maxlength="100" id="client_name" name="اسم العميل" placeholder="اكتب اسمك" required>
+        <div class="form-group">
+          <label for="client_name">👤 الاسم بالكامل *</label>
+          <input type="text" autocomplete="name" maxlength="100" id="client_name" name="اسم العميل" placeholder="اكتب اسمك الكريم" required>
         </div>
 
-        <div class="field">
-          <label for="client_phone">رقم الهاتف للتواصل *</label>
-          <input type="tel" id="client_phone" name="رقم الهاتف" placeholder="مثال: 01030149010" required dir="ltr" inputmode="tel" autocomplete="tel" maxlength="25" pattern="[+0-9٠-٩() .−-]{7,25}">
+        <div class="form-group">
+          <label for="client_phone">📱 رقم الهاتف للتواصل *</label>
+          <input type="tel" id="client_phone" name="رقم الهاتف" placeholder="مثال: 01030149010" required dir="ltr" inputmode="tel" autocomplete="tel" maxlength="25" pattern="[+0-9٠-٩() .−-]{7,25}" title="أدخل رقم هاتف صالحًا، ويمكن كتابة كود الدولة">
         </div>
 
-        <div class="field">
-          <label for="device_type">نوع الجهاز المعطل *</label>
+        <div class="form-group">
+          <label for="device_type">⚙️ نوع الجهاز المعطل *</label>
           <select id="device_type" name="نوع الجهاز" required>
             <option value="" disabled selected>اختر جهاز كريازي...</option>
-            <option value="صيانة غسالات كريازى">صيانة غسالات كريازى</option>
-            <option value="صيانة ثلاجات كريازى">صيانة ثلاجات كريازى</option>
-            <option value="صيانة ديب فريزر كريازى">صيانة ديب فريزر كريازى</option>
-            <option value="صيانة بوتاجازات كريازى">صيانة بوتاجازات كريازى</option>
-            <option value="صيانة سخانات كريازى">صيانة سخانات كريازى</option>
-            <option value="صيانة تكييفات كريازى">صيانة تكييفات كريازى</option>
+            <option value="ثلاجة / ديب فريزر كريازى">ثلاجة / ديب فريزر كريازى</option>
+            <option value="غسالة أوتوماتيك / فوق أوتوماتيك كريازى">غسالة أوتوماتيك / فوق أوتوماتيك كريازى</option>
+            <option value="بوتاجاز / فرن بلت إن كريازى">بوتاجاز / فرن بلت إن كريازى</option>
+            <option value="سخان مياه كريازى">سخان مياه كريازى</option>
+            <option value="تكييف كريازى">تكييف كريازى</option>
           </select>
         </div>
 
-        <div class="field">
-          <label for="visit_time">الفترة المفضلة للزيارة المنزلية *</label>
+        <div class="form-group">
+          <label for="visit_time">⏱️ الموعد المفضل للزيارة *</label>
           <select id="visit_time" name="الموعد المفضل للزيارة" required>
-            <option value="طلب زيارة حسب التوافر">حسب التوافر اليوم</option>
-            <option value="الفترة الصباحية (8 ص - 2 م)">الفترة الصباحية (8 ص – 2 م)</option>
-            <option value="الفترة المسائية (2 م - 9 م)">الفترة المسائية (2 م – 9 م)</option>
+            <option value="طلب زيارة عاجلة حسب التوافر">⚡ طارئ / بأسرع وقت اليوم</option>
+            <option value="الفترة الصباحية (10 ص - 2 م)">الفترة الصباحية (10 صباحاً - 2 ظهراً)</option>
+            <option value="الفترة المسائية (3 م - 8 م)">الفترة المسائية (3 عصراً - 8 مساءً)</option>
           </select>
         </div>
 
-        <div class="field span-2">
-          <label for="client_address">العنوان والمنطقة للزيارة المنزلية بالتفصيل *</label>
+        <div class="form-group full-width">
+          <label for="client_address">📍 العنوان بالتفصيل (القاهرة أو الجيزة) *</label>
           <input type="text" autocomplete="street-address" maxlength="300" id="client_address" name="العنوان بالتفصيل" placeholder="مثال: مدينة نصر، المعادي، التجمع، الدقي، المهندسين، فيصل، الهرم، 6 أكتوبر..." required>
         </div>
 
-        <div class="field span-2">
-          <label for="problem_details">وصف المشكلة أو مظهر العطل *</label>
-          <textarea id="problem_details" name="تفاصيل ومظهر العطل" rows="3" maxlength="2000" placeholder="وضح طبيعة العطل أو كود العطل الظاهر..." required></textarea>
+        <div class="form-group full-width">
+          <label for="problem_details">📝 وصف المشكلة أو مظهر العطل *</label>
+          <textarea id="problem_details" name="تفاصيل ومظهر العطل" rows="3" maxlength="2000" placeholder="وضح المشكلة (مثال: الثلاجة لا تبرد، الغسالة لا تطرد المياه...)" required></textarea>
         </div>
 
-        <button type="submit" class="submit-request">إرسال بلاغ الصيانة الآن</button>
+        <button type="submit" class="submit-btn">إرسال بلاغ الصيانة الآن 🚀</button>
       </form>
-      <p class="form-note">تُرسل بيانات البلاغ عبر FormSubmit لترتيب الزيارة المنزلية والتواصل معك. <a href="#privacy-policy">سياسة الخصوصية</a></p>
+      <p class="form-footer-note">نستخدم بياناتك للتواصل بشأن طلب الصيانة. تُرسل بيانات النموذج عبر FormSubmit إلى بريد المركز. <a href="#privacy-policy" style="color:#7dd3fc">تفاصيل الخصوصية</a></p>
     </section>
 
     <div class="location-split">
@@ -1198,6 +1296,7 @@
           <li><strong>الاسم في الخريطة:</strong> شركة صيانة كريازي في الجيزة Receve</li>
           <li><strong>العنوان المسجل:</strong> 11 El-Saleh Ayoub St, Al Gabalayah, Zamalek, Cairo Governorate 4270123</li>
           <li><strong>رقم الهاتف:</strong> <a href="tel:+201030149010">01030149010</a></li>
+          <li><strong>واتساب:</strong> <a href="https://wa.me/201156174546" target="_blank" rel="noopener" dir="ltr">+20 11 56174546</a></li>
           <li><strong>مواعيد العمل:</strong> يوميًا من 8:00 صباحًا حتى 1:00 صباحًا</li>
         </ul>
       </section>
@@ -1261,7 +1360,7 @@
         <li>عين شمس</li>
         <li>المقطم</li>
       </ul>
-      <p class="coverage-foot">اذكر الحي والشارع وأقرب علامة مميزة عند التواصل على 01030149010 لتنسيق الزيارة المنزلية.</p>
+      <p class="coverage-foot">اذكر الحي والشارع وأقرب علامة مميزة عند التواصل على 01030149010 أو واتساب 01156174546 لتنسيق الزيارة المنزلية.</p>
     </section>
 
     <section aria-labelledby="faq-heading">
@@ -1273,7 +1372,7 @@
       <div class="faq-stack">
         <div class="faq-card">
           <h3>1. كيف يمكنني حجز موعد صيانة كريازى؟</h3>
-          <p>يمكنك الاتصال مباشرة على 01030149010 أو إرسال بيانات البلاغ عبر نموذج الحجز في الصفحة، مع توضيح نوع الجهاز والموديل إن أمكن ووصف العطل والمنطقة لتنسيق موعد الزيارة المنزلية.</p>
+          <p>يمكنك الاتصال مباشرة على 01030149010 أو مراسلتنا عبر واتساب على 01156174546 أو إرسال بيانات البلاغ عبر نموذج الحجز في الصفحة، مع توضيح نوع الجهاز والموديل إن أمكن ووصف العطل والمنطقة لتنسيق موعد الزيارة المنزلية.</p>
         </div>
         <div class="faq-card">
           <h3>2. ما الأجهزة المنزلية التي يغطيها مركز صيانة كريازى؟</h3>
@@ -1297,7 +1396,7 @@
         </div>
         <div class="faq-card">
           <h3>7. ما البيانات التي يفضل تجهيزها عند تسجيل البلاغ؟</h3>
-          <p>يفضل تجهيز الاسم، رقم الهاتف، العنوان التفصيلي للزيارة المنزلية، نوع الجهاز والموديل إن وجد، ووصف واضح لمظهر العطل أو رمز الخطأ الظاهر.</p>
+          <p>يفضل تجهيز الاسم، رقم الهاتف، العنوان التفصيلي للزيارة المنزلية، نوع الجهاز والموديل إن وجد، ووصف واضح لمظهر العطل أو كود العطل الظاهر.</p>
         </div>
         <div class="faq-card">
           <h3>8. لماذا يعتمد المركز على التشخيص قبل تغيير أي جزء؟</h3>
@@ -1309,20 +1408,20 @@
         </div>
         <div class="faq-card">
           <h3>10. ما نطاق التمركز والعنوان المسجل للخدمة المنزلية؟</h3>
-          <p>البيانات المسجلة هي 11 El-Saleh Ayoub St, Al Gabalayah, Zamalek, Cairo Governorate 4270123، وتُقدم خدماتنا كخدمة صيانة منزلية في القاهرة والجيزة، ويمكن التواصل على 01030149010.</p>
+          <p>البيانات المسجلة هي 11 El-Saleh Ayoub St, Al Gabalayah, Zamalek, Cairo Governorate 4270123، وتُقدم خدماتنا كخدمة صيانة منزلية في القاهرة والجيزة، ويمكن التواصل على 01030149010 أو واتساب 01156174546.</p>
         </div>
       </div>
     </section>
 
     <section class="privacy-box" id="privacy-policy">
       <h2>خصوصية طلبات الصيانة</h2>
-      <p>يُستخدم النموذج لجمع الاسم والهاتف والعنوان ووصف العطل لغرض التواصل وترتيب الزيارة المنزلية فقط وتُرسل البيانات عبر FormSubmit. يرجى عدم إدخال بيانات دفع أو كلمات مرور. للاستفسار اتصل على <a href="tel:+201030149010">01030149010</a>.</p>
+      <p>يُستخدم النموذج لجمع الاسم والهاتف والعنوان ووصف العطل لغرض التواصل وترتيب الزيارة المنزلية فقط وتُرسل البيانات عبر FormSubmit. يرجى عدم إدخال بيانات دفع أو كلمات مرور. للاستفسار اتصل على <a href="tel:+201030149010">01030149010</a> أو تواصل عبر واتساب <a href="https://wa.me/201156174546" target="_blank" rel="noopener">01156174546</a>.</p>
     </section>
   </main>
 
   <footer>
     <div class="footer-brand">جميع الحقوق محفوظة © 2026 | مركز صيانة كريازى</div>
-    <p>خدمة صيانة منزلية وفحص وتشخيص لأجهزة كريازي في القاهرة والجيزة — <a href="tel:+201030149010">01030149010</a></p>
+    <p>خدمة صيانة منزلية وفحص وتشخيص لأجهزة كريازي في القاهرة والجيزة — <a href="tel:+201030149010">01030149010</a> | واتساب: <a href="https://wa.me/201156174546" target="_blank" rel="noopener">01156174546</a></p>
 
     <div class="footer-services">
       <a href="https://maintenance-eg.net/refrigerators.html">صيانة الثلاجات</a>
