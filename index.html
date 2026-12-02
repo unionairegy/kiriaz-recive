@@ -660,6 +660,47 @@
     .safety-alert h4 { color: #991b1b; font-size: 1.04rem; font-weight: 800; margin-bottom: 0.3rem; }
     .safety-alert p { color: #7f1d1d; font-size: 0.92rem; }
 
+    /* الإضافات الكونتنتية الجديدة (ميدان + فئات + سيناريوهات تشغيلية + تجهيز الزيارة) */
+    .field-depth-section {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: clamp(1.5rem, 3.5vw, 2.4rem);
+      margin-bottom: 3.2rem;
+      box-shadow: 0 4px 14px rgba(15, 30, 51, 0.03);
+    }
+    .field-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+      gap: 1.25rem;
+      margin-top: 1.25rem;
+    }
+    .field-card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.35rem;
+    }
+    .field-card h3 {
+      color: var(--navy);
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+    }
+    .field-card p {
+      color: var(--text-sub);
+      font-size: 0.92rem;
+      margin-bottom: 0.65rem;
+    }
+    .field-card ul {
+      padding-right: 1.15rem;
+      color: var(--text-main);
+      font-size: 0.9rem;
+    }
+    .field-card li {
+      margin-bottom: 0.35rem;
+    }
+
     .workflow-band {
       background: var(--bg-surface);
       border: 1px solid var(--border);
@@ -983,6 +1024,7 @@
     <div class="header-actions">
       <a href="#intro-overview" class="btn-outline">نظرة عامة</a>
       <a href="#codes-table-section" class="btn-outline">أكواد الأعطال</a>
+      <a href="#field-details-section" class="btn-outline">تفاصيل الفحص</a>
       <a href="#booking-section" class="btn-outline">تسجيل بلاغ</a>
       <a href="tel:+201030149010" class="btn-call">اتصل: 01030149010</a>
       <a href="https://wa.me/201156174546" target="_blank" rel="noopener" class="btn-wa">واتساب</a>
@@ -1199,6 +1241,56 @@
       </div>
     </section>
 
+    <!-- قسم التفاصيل الميدانية والفروق التشغيلية وتجهيز الزيارة -->
+    <section class="field-depth-section" id="field-details-section" aria-labelledby="field-heading">
+      <div class="section-head">
+        <h2 id="field-heading">منظومة الفحص الميداني وفروق الفئات وحالات التشغيل</h2>
+        <p>إيضاحات عملية من واقع الصيانة المنزلية لتحديد السبب الفعلي قبل تغيير أي مكون وتجهيز الزيارة بدقة</p>
+      </div>
+
+      <div class="field-grid">
+        <article class="field-card">
+          <h3>منظومة الفحص والاختبار قبل التسليم</h3>
+          <p>العطل الظاهر في أي جهاز قد ينتج عن أكثر من مكون داخل نفس الدائرة، لذلك يبدأ العمل بفحص العناصر المرتبطة بالعطل وقياس حالتها الفعلية قبل اتخاذ قرار الإصلاح.</p>
+          <ul>
+            <li>فحص الدوائر الكهربائية والميكانيكية وحساسات القياس حسب طبيعة العطل.</li>
+            <li>تحديد الجزء المرتبط بالمشكلة بدقة لتفادي التغيير العشوائي للأجزاء.</li>
+            <li>تشغيل الجهاز واختبار الوظائف الأساسية بعد انتهاء الإصلاح للتأكد من الاستقرار.</li>
+          </ul>
+        </article>
+
+        <article class="field-card">
+          <h3>فروق الفئات وأنظمة التشغيل داخل الجهاز الواحد</h3>
+          <p>تختلف آلية العمل ومسببات الأعطال باختلاف تصميم كل فئة وموديل، حتى داخل نفس نوع الجهاز من أجهزة كريازي.</p>
+          <ul>
+            <li><strong>الغسالات:</strong> تختلف تفاصيل الحركة والطرد والعصر واللوحة بين الغسالات الأوتوماتيك والفوق أوتوماتيك.</li>
+            <li><strong>التبريد والتجميد:</strong> تختلف مسارات الهواء وإذابة الثلج بين أنظمة No-Frost والتبريد التقليدي والديب فريزر الرأسي والأفقي.</li>
+            <li><strong>السخانات والبوتاجازات:</strong> تختلف نقاط الفحص بين أنظمة الإشعال والغاز والكهرباء والحرارة والأمان.</li>
+          </ul>
+        </article>
+
+        <article class="field-card">
+          <h3>حالات تبدو كعطل لكن سببها تشغيلي أو مؤقت</h3>
+          <p>أحيانًا يظهر سلوك غير معتاد أو تنبيه مؤقت نتيجة ظروف تشغيلية أو محيطية لا تعني بالضرورة تلف مكون رئيسي.</p>
+          <ul>
+            <li>تأثر التبريد أو إعادة الضبط مؤقتًا بعد انقطاع التيار أو فتح الباب بكثرة أو إدخال أطعمة ساخنة.</li>
+            <li>توقف أو تعطل دورة العصر أو سحب المياه بسبب عدم توازن الغسيل أو ضعف ضغط المياه أو انثناء الخرطوم.</li>
+            <li>ظهور كود مؤقت ثم اختفاؤه أو عودته بعد إعادة التشغيل، مما يستدعي تسجيل الكود وملاحظة تكراره.</li>
+          </ul>
+        </article>
+
+        <article class="field-card">
+          <h3>تجهّز إيه قبل وصول الفني للمنزل؟</h3>
+          <p>تجهيز بعض البيانات والمكان قبل موعد الزيارة المنزلية يساعد على سرعة الفحص وتحديد الإجراء المناسب بوضوح.</p>
+          <ul>
+            <li>تجهيز نوع الجهاز والموديل إن أمكن، أو صورة من ملصق البيانات وكود الخطأ الظاهر.</li>
+            <li>إتاحة مساحة مناسبة وحركة مريحة حول الجهاز لفحصه بأمان داخل المنزل.</li>
+            <li>الالتزام بفصل الجهاز فورًا في الحالات الخطرة وعدم تكرار التشغيل قبل الفحص.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
     <section class="workflow-band">
       <div class="section-head">
         <h2>خطوات تسجيل ومتابعة البلاغ</h2>
@@ -1367,7 +1459,7 @@
     <section aria-labelledby="faq-heading">
       <div class="section-head">
         <h2 id="faq-heading">الأسئلة الشائعة حول صيانة كريازى</h2>
-        <p>10 أسئلة وإجابات واضحة حول الحجز والأجهزة والتشخيص والمواعيد</p>
+        <p>13 سؤالًا وإجابة واضحة حول الحجز والأجهزة والتشخيص والمواعيد والواقع الميداني</p>
       </div>
 
       <div class="faq-stack">
@@ -1411,6 +1503,18 @@
           <h3>10. ما نطاق التمركز والعنوان المسجل للخدمة المنزلية؟</h3>
           <p>البيانات المسجلة هي 11 El-Saleh Ayoub St, Al Gabalayah, Zamalek, Cairo Governorate 4270123، وتُقدم خدماتنا كخدمة صيانة منزلية في القاهرة والجيزة، ويمكن التواصل على 01030149010 أو واتساب 01156174546.</p>
         </div>
+        <div class="faq-card">
+          <h3>11. ماذا أفعل إذا ظهر كود عطل أو توقف الجهاز ثم عاد للعمل بعد فصل الكهرباء؟</h3>
+          <p>سجّل رمز الكود أو وصف ما حدث قبل فصل الكهرباء، وراقب هل يتكرر الظهور أثناء التشغيل؛ لأن الكود المؤقت قد يدل على بداية خلل في حساس أو دائرة أو ظرف تشغيلي يحتاج فحصًا دقيقًا.</p>
+        </div>
+        <div class="faq-card">
+          <h3>12. كيف أجهّز الجهاز ومكان العمل قبل وصول الفني؟</h3>
+          <p>تأكد من إتاحة مساحة مناسبة حول الجهاز وحرية الوصول لمصادر الكهرباء أو المياه أو الغاز، وجهّز الموديل أو صورة ملصق البيانات إن وجد لتسهيل التشخيص داخل المنزل.</p>
+        </div>
+        <div class="faq-card">
+          <h3>13. متى يتم إيقاف الجهاز فورًا قبل طلب الزيارة؟</h3>
+          <p>عند ظهور رائحة احتراق أو سخونة غير طبيعية أو شرر أو تسريب مياه قرب توصيلات كهربائية أو أي رائحة غاز، يتم فصل المصدر فورًا وعدم تكرار التشغيل لحين الفحص المتخصص.</p>
+        </div>
       </div>
     </section>
 
@@ -1440,5 +1544,6 @@
 
     <div class="footer-disclaimer"><strong>إخلاء مسؤولية:</strong> نحن مركز إصلاح وصيانة مستقل للأجهزة المنزلية، وغير تابع لأي توكيل. العلامات التجارية ملك لأصحابها.</div>
   </footer>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"8aafc9daa9ae4bbb8cf912981f8e96ab","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
